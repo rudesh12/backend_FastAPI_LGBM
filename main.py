@@ -64,9 +64,8 @@ app.add_middleware(
 )
 
 # Determine the base directory (adjust as needed)
-BASE_DIR = pathlib.Path(__file__).parent.parent
+BASE_DIR = pathlib.Path(__file__).parent
 
-# Update these paths based on your deployment structure (e.g., assets folder)
 encoder_path = os.path.join(BASE_DIR, "assets", "encoder.pkl")
 model_path = os.path.join(BASE_DIR, "assets", "house_price_model.pkl")
 
