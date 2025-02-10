@@ -75,6 +75,10 @@ with open(encoder_path, "rb") as f:
 with open(model_path, "rb") as f:
     model = pickle.load(f)
 
+@app.get("/keepalive")
+def keep_alive():
+    return {"status": "ok"}
+
 @app.post("/predict")
 def predict(data: HouseData):
     try:
